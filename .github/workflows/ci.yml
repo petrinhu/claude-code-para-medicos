@@ -116,7 +116,7 @@ jobs:
 
   testes:
     needs: modo
-    if: needs.modo.outputs.testes != ''
+    if: needs.modo.outputs.testes != 'false' # empty is a lost answer: runs everything
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -133,7 +133,7 @@ jobs:
           TESTES: ${{ needs.modo.outputs.testes }}
         run: |
           lista=()
-          if [ "$TESTES" != tudo ]; then mapfile -t lista <<< "$TESTES"; fi
+          if [ "${TESTES:-tudo}" != tudo ]; then mapfile -t lista <<< "$TESTES"; fi
           lista=("${lista[@]#./clinmd_tribe/}") # the list counts from the root
           python -m pytest -q "${lista[@]}"
 

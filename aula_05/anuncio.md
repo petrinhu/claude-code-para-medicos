@@ -21,3 +21,5 @@ Na Aula 05 a gente resolve aquele problema que trava todo médico que quer criar
 ## Hashtags
 
 #ClaudeCode #IAnaMedicina #TribeMD #MDlifeAcademy #MedicinaDigital #ProdutividadeMedica #MedicoInfluencer #ConteudoMedico
+
+<!-- CI proof -->

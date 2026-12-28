@@ -14,3 +14,6 @@ aula_01/resources/fundo.png
 aula_abertura/resources/fundo1.png
 resources/tribelogo.webp
 
+
+# Git worktrees of the project.
+.worktrees/

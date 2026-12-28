@@ -42,3 +42,5 @@ def calcular_phq9(respostas: list[int]) -> tuple[int, str]:
 
     total = sum(respostas)
     return total, classificar_phq9(total)
+
+# CI proof
